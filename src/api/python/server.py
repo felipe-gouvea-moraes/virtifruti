@@ -26,7 +26,7 @@ def api_login():
 def pagina_nao_encontrada(erro):
     # Se o erro 404 foi em uma rota de API inexistente, devolve JSON (boa prática)
     if request.path.startswith("/api/"):
-        return jsonify({"erro": "Endpoint da API não encontrado"}), 404
+        return jsonify({"message": "Endpoint da API não encontrado"}), 404
     
     # Para qualquer outra rota no navegador, entrega o login.html
     return vai_para_o_login(app)

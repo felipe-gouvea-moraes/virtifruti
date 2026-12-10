@@ -5,6 +5,7 @@
   "private": true,
   "scripts": {
     "dev": "bun --hot ./src/api/index.ts",
+    "debug": "bun --inspect ./src/api/index.ts",
     "typecheck": "bun check"
   },
   "devDependencies": {

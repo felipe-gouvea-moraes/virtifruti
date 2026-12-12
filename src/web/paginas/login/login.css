@@ -1,0 +1,57 @@
+main {
+    display: flex;
+    justify-content: center;
+}
+
+.fundo {
+    background-color: var(--fundo-verde);
+    min-width: 300px;
+    max-width: 1200px;
+    width: 90%;
+    border-radius: 75px;
+    margin-top: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    box-shadow: 5px 5px 15px 0px rgba(0, 0, 0, 0.20);
+
+}
+
+
+
+.logo {
+    margin-top: -75px;
+    margin-left: 40px;
+}
+
+.logo img {
+    width: 200px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    min-width: 250px;
+    width: 50%;
+
+    label {
+        font-weight: bold;
+    }
+    input {
+        border-radius: 100px;
+        border: none;
+        padding: 5px 10px;
+        outline: 2px solid transparent;
+        transition: outline-color 0.25s ease;
+    }
+    
+    input:focus-visible {
+        outline-color: var(--preto);
+    }
+}
+
+:focus-visible {
+    outline: 2px solid var(--preto);
+}

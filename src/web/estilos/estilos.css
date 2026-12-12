@@ -1,0 +1,31 @@
+:root {
+    --fundo-verde: #D4F3AE;
+    --preto: #323226;
+    --fundo-branco: #FFF8DA
+}
+
+@font-face {
+    font-family: "corpo";
+    src: url("./fontes/Charis_SIL/CharisSIL-Regular.ttf");
+}
+
+@font-face {
+    font-family: "titulo";
+    src: url("./fontes/Mogra/Mogra-Regular.ttf");
+    font-weight: 3;
+}
+
+* {
+    font-family: "corpo";
+    color: var(--preto)
+
+}
+
+h1 {
+    font-family: "titulo";
+}
+
+
+html {
+    background-color: var(--fundo-branco);
+}

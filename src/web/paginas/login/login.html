@@ -1,13 +1,40 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>VirtiFruti - Login</title>
+    <link rel="stylesheet" href="login.css">
+    <link rel="stylesheet" href="../../estilos/estilos.css">
+    <link rel="icon" type="type=" image/svg+xml" href="../../img/logo.svg">
 </head>
+
 <body>
-    <header>
-        <h1>VirtiFruti - Login</h1>
-    </header>
+    <main>
+        <div class="fundo">
+            <div class="logo">
+                <img src="../../img/logo.svg" alt="VirtiFruti">
+            </div>
+            <h1>Faça seu login</h1>
+            <div class="campo">
+                <label for="nome">Nome</label>
+                <input type="text" id="nome">
+            </div>
+            <div class="campo">
+                <label for="senha">Senha</label>
+                <input type="password" id="senha">
+            </div>
+            <div>
+                <button id="login">Login</button>
+            </div>
+            <div>
+                Nome ou senha inválidos
+            </div>
+        </div>
+    </main>
+    <script type="module" src="./login_view.ts"></script>
+    <script type="module" src="./login_http.ts"></script>
 </body>
+
 </html>

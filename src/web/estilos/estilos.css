@@ -1,7 +1,10 @@
 :root {
     --fundo-verde: #D4F3AE;
     --preto: #323226;
-    --fundo-branco: #FFF8DA
+    --fundo-branco: #FFF8DA;
+    --laranja-forte: #DF5000;
+    --vermelho: #AC0000;
+    --vermelho-semi: #ff00004d;
 }
 
 @font-face {

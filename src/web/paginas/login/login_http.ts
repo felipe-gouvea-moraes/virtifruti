@@ -1,4 +1,5 @@
 import type { LoginRequest } from "../../../shared/login.contract"
+import { popparErroLogin } from "./login_view"
 
 const nome = document.getElementById("nome") as HTMLInputElement
 const senha = document.getElementById("senha") as HTMLInputElement
@@ -22,6 +23,10 @@ async function logar(): Promise<void> {
     if (response.ok) {
         alert("ok")
     } else {
+
+        if (response.status == 401) {
+            popparErroLogin()
+        }
         alert(response.status)
     }
 }

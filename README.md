@@ -1,13 +1,15 @@
-# virtifruti
+# Virtifruti
 Projeto de aprendizado de construção full stack
 
-# versões
+# Versões
+
+## 0.4.2 15/12/2026
+- Refatorei os ativos base da web, os separando por pastas.
+- Dei início á area do gerente, começando pela página do gerenciamento de funcionários.
 
 ## 0.4.1 14/12/2026
 - Refatorei o processamento de dados do servidor de realizar login, separando os serviços http, camada de dados, controller, repository, dentre outros.
 - Criei o test.ts, me permitindo testar funcões específicas dentro do projeto sem ter que dar início ao servidor.
-- Refatorei os ativos base da web, os separando por pastas.
-- Dei início á area do gerente, começando pela página do gerenciamento de funcionários.
 
 ## 0.4 13/12/2026
 - implementei o TypeScript na página de login, a deixando reativa.

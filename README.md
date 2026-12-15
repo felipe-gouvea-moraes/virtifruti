@@ -4,12 +4,14 @@ Projeto de aprendizado de construção full stack
 # versões
 
 ## 0.4.1 14/12/2026
-- Refatorei o processamento de dados do servidor de realizar login, separando os recursos, serviços http, camada de dados, controller, repository, dentre outros.
+- Refatorei o processamento de dados do servidor de realizar login, separando os serviços http, camada de dados, controller, repository, dentre outros.
 - Criei o test.ts, me permitindo testar funcões específicas dentro do projeto sem ter que dar início ao servidor.
+- Refatorei os ativos base da web, os separando por pastas.
+- Dei início á area do gerente, começando pela página do gerenciamento de funcionários.
 
 ## 0.4 13/12/2026
 - implementei o TypeScript na página de login, a deixando reativa.
-- Fiz um campod e erro que ocorre quando o servidor retorna 401.
+- Fiz um campo de erro que aparece quando o servidor retorna 401.
 - Fiz o POST na parte do cliente (Logar).
 - Fiz o processamento do POST de logar (ainda de forma all in one no arquivo index.ts), que valida se o usuário está no banco de dados.
 - Para a implementação do Post, também criei o shared (contratos) e o .env.

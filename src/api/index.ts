@@ -1,26 +1,23 @@
-import { file, serve } from "bun";
+import { serve } from "bun";
 import login from "../web/paginas/login/login.html"
-import type { LoginRequest } from "../shared/login.contract";
+import funcionarios from "../web/paginas/area_gerente/funcionarios/funcionarios.html"
 
-const ip = "192.168.0.18" 
+import { http_status } from "./servicos/http/http";
+import { tratarLogin } from "./recursos/login/login.controler";
+
+const ip = "192.168.0.18"
 const message = "Endpoint da API não encontrado"
-export const http_status = {
-    NOT_FOUND: 404
-}
 
 const net = Bun.argv[2] === "net"
 
 const app = serve({
     port: 3000,
-    hostname: net ? "0.0.0.0": "localhost",
+    hostname: net ? "0.0.0.0" : "localhost",
     routes: {
         "/*": login,
-        "/api/login": {POST: async request => {
-            const requestData = await request.json() as LoginRequest
-            console.log(requestData)
-            return new Response(null,{status: 401})
-        }},
-        "/api/*": Response.json({message}, {status: http_status.NOT_FOUND})
+        "/gerente/funcionarios": funcionarios,
+        "/api/login": tratarLogin,
+        "/api/*": Response.json({ message }, { status: http_status.NAO_ENCONTRADO })
     }
 })
 

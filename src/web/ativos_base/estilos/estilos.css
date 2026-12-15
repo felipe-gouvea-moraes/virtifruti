@@ -9,12 +9,12 @@
 
 @font-face {
     font-family: "corpo";
-    src: url("./fontes/Charis_SIL/CharisSIL-Regular.ttf");
+    src: url("../fontes/Charis_SIL/CharisSIL-Regular.ttf");
 }
 
 @font-face {
     font-family: "titulo";
-    src: url("./fontes/Mogra/Mogra-Regular.ttf");
+    src: url("../fontes/Mogra/Mogra-Regular.ttf");
     font-weight: 3;
 }
 

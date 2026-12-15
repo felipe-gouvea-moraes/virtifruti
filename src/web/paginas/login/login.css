@@ -87,13 +87,11 @@ h1 {
         width: 200px;
 
         border: none;
-        outline: 2px solid transparent;
         background-color: #fdad7e;
         color: var(--fundo-branco);
         font-size: 20px;
         border-radius: 100px;
-
-        transition: all 0.5s ease, outline 0.25s ease;
+        transition: all 0.5s ease;
     }
 
 }
@@ -103,7 +101,6 @@ input:hover {
 }
 
 button:enabled:hover {
-    outline: 2px solid var(--preto);
     transform: scaleX(1.05);
 }
 

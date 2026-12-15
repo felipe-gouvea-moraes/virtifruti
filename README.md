@@ -3,14 +3,28 @@ Projeto de aprendizado de construção full stack
 
 # versões
 
-## 0.003 11/12/2026
-- Página login quase feita aaaaaaaaa
+## 0.4.1 14/12/2026
+- Refatorei o processamento de dados do servidor de realizar login, separando os recursos, serviços http, camada de dados, controller, repository, dentre outros.
+- Criei o test.ts, me permitindo testar funcões específicas dentro do projeto sem ter que dar início ao servidor.
 
-## 0.002 09/12/2026
+## 0.4 13/12/2026
+- implementei o TypeScript na página de login, a deixando reativa.
+- Fiz um campod e erro que ocorre quando o servidor retorna 401.
+- Fiz o POST na parte do cliente (Logar).
+- Fiz o processamento do POST de logar (ainda de forma all in one no arquivo index.ts), que valida se o usuário está no banco de dados.
+- Para a implementação do Post, também criei o shared (contratos) e o .env.
+
+## 0.3.1 12/12/2026
+- Finalizei a extrutura e estilização do site.
+
+## 0.3 11/12/2026
+- Avancei a produção da página de login, montando sua extrutura e chegando na metade da estilização
+
+## 0.2 09/12/2026
 - Incluí o rest http e o debuger do bun.
 - Implementei a validação de rotas da API do bun.
 - Iniciei o banco de dados, junto com o entendimento do Hash BCrypt e ULID para Ids
 
-## 0.001 07/12/2026
+## 0.1 07/12/2026
 - Criei o projeto bun, fazendo o servidor HTTP  bun e python.
 - Também comecei a estruturação web.

@@ -4,6 +4,7 @@ import funcionarios from "../web/paginas/area_gerente/funcionarios/funcionarios.
 
 import { http_status } from "./servicos/http/http";
 import { tratarLogin } from "./recursos/login/login.controler";
+import { obterPerfilLogado } from "./recursos/perfil/perfil.controler";
 
 const ip = "192.168.0.18"
 const message = "Endpoint da API não encontrado"
@@ -17,6 +18,7 @@ const app = serve({
         "/*": login,
         "/gerente/funcionarios": funcionarios,
         "/api/login": tratarLogin,
+        "/api/perfil": obterPerfilLogado,
         "/api/*": Response.json({ message }, { status: http_status.NAO_ENCONTRADO })
     }
 })

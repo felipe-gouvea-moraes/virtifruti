@@ -3,8 +3,10 @@
     --preto: #323226;
     --fundo-branco: #FFF8DA;
     --laranja-forte: #DF5000;
-    --vermelho: #AC0000;
+    --vermelho-erro: #AC0000;
     --vermelho-semi: #ff00004d;
+    --fundo-vermelho: #FFC8A9;
+    --fundo-amarelo: #FFDB99;
 }
 
 @font-face {
@@ -31,4 +33,9 @@ h1 {
 
 html {
     background-color: var(--fundo-branco);
+}
+
+body {
+    padding: 0;
+    margin: 0;
 }

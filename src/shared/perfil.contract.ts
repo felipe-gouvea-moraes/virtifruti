@@ -1,0 +1,1 @@
+export type PerfilResponse = { perfil?: "gerente" | "funcionario" }

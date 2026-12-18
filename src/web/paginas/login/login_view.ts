@@ -1,4 +1,6 @@
 import { cloneNode } from "typescript/unstable/ast/factory"
+import { verificarPerfil } from "../../ativos_base/scripts/verificar.perfil"
+import { logar } from "./login_http"
 
 const fundo = document.getElementById("fundo") as HTMLDivElement
 const nome = document.getElementById("nome") as HTMLInputElement
@@ -8,8 +10,13 @@ const login = document.getElementById("login") as HTMLButtonElement
 
 nome.addEventListener("input", habilitarLogin)
 senha.addEventListener("input", habilitarLogin)
+login.addEventListener("click", () => logar(nome.value, senha.value))
 
-function main() {
+async function main() {
+    const url = await verificarPerfil()
+    if (!!url) {
+        window.location.replace(url)
+    }
     login.disabled = true
 }
 

@@ -120,14 +120,14 @@ button:enabled:hover {
 
     border-radius: 100px;
     border-style: dashed;
-    border-color: var(--vermelho);
+    border-color: var(--vermelho-erro);
 
     background-color: var(--vermelho-semi);
 
     p {
         margin: 0;
         font-weight: bold;
-        color: var(--vermelho);
+        color: var(--vermelho-erro);
     }
 
 }

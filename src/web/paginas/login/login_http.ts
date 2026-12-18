@@ -1,15 +1,10 @@
-import type { LoginRequest } from "../../../shared/login.contract"
+import type { LoginRequest, LoginResponse } from "../../../shared/login.contract"
 import { popparErroLogin } from "./login_view"
 
-const nome = document.getElementById("nome") as HTMLInputElement
-const senha = document.getElementById("senha") as HTMLInputElement
-const login = document.getElementById("login") as HTMLButtonElement
-login.addEventListener("click", logar)
-
-async function logar(): Promise<void> {
+export async function logar(nome: string, senha: string): Promise<void> {
     const requestData: LoginRequest = {
-        nome: nome.value,
-        senha: senha.value
+        nome,
+        senha
     }
 
     const response = await fetch("/api/login", {
@@ -20,13 +15,17 @@ async function logar(): Promise<void> {
         body: JSON.stringify(requestData)
     })
 
-    if (response.ok) {
-        alert("ok")
-    } else {
-
+    if (!response.ok) {
         if (response.status == 401) {
             popparErroLogin()
         }
         alert(response.status)
+    } else {
+        const responseData = await response.json() as LoginResponse
+        if (responseData.perfil == "gerente") {
+            window.location.assign("/gerente/funcionarios")
+        } else {
+            alert("Sua área ainda está em desenvolvimento!")
+        }
     }
 }
